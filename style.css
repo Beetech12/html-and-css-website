@@ -1,0 +1,62 @@
+body {
+  font-family: "Merriweather", serif;
+  display: flex;
+  margin: 50px 50px 0px 50px;
+  flex-direction: column;
+  min-height: 95vh;
+  background-color: #f2eae0;
+}
+.main {
+  flex: 1;
+}
+h1 {
+  font-size: 5rem;
+}
+h2 {
+  color: #ff8040;
+}
+.card {
+  width: 45%;
+}
+.left {
+  float: left;
+}
+.right {
+  float: right;
+}
+.bee-image {
+  height: 200px;
+  width: 300px;
+  float: left;
+  margin-right: 50px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+}
+.logo {
+  height: 150px;
+  width: 150px;
+}
+#best {
+  color: blue;
+}
+footer {
+  color: blue;
+  text-align: right;
+}
+@media (max-width: 680px) {
+  h1 {
+    font-size: 3.5rem;
+    text-align: center;
+    width: 100%;
+  }
+  .card {
+    width: 100%;
+    text-align: justify;
+    display: block;
+  }
+  .card > img {
+    width: 100%;
+    display: inline;
+    margin-bottom: 30px;
+  }
+}
